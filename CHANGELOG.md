@@ -3,6 +3,16 @@
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 versioning is [SemVer](https://semver.org/).
 
+## [0.3.146] - 2026-12-01
+
+### Changed
+
+- Beacon servers run Subnautica 2's Tar Trek update.
+
+### Known issue
+
+- If you drop out and join again right away, the server may not know you yet. Wait two minutes, then join again. A fix is coming.
+
 ## [0.3.145] - 2026-11-26
 
 ### Changed
