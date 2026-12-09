@@ -15,7 +15,7 @@ Restore and import stop the Subnautica 2 process, take a pre-restore snapshot (s
 
 Restore and import need BeaconServer to start the game itself (`SnInstallRoot` or `SnExecutablePath` set), because only then does the world come back up after the swap. A server whose game is started by a hosting panel answers both with HTTP 409 and reports `"world_restore": false` in `/api/v1/health`; use the host's own backups there. Downloading snapshots works on both.
 
-Snapshots are also taken automatically on every game auto-save (Subnautica 2 auto-saves about every 2 minutes; Beacon debounces to at most one snapshot per ~45 seconds) while `SnapshotsEnabled` is on, and are rotated out after 30 days. You usually don't need to snapshot manually before normal play.
+When `SnapshotsEnabled` is on, BeaconServer backs up the world at each game autosave, about every two minutes. Automatic backups share up to 512 MB by default, or a tenth of the drive’s free space if that is less. BeaconServer removes older automatic backups to stay within that limit and removes any over 30 days old. It keeps backups you request, saves you upload and copies made before a restore. On a Survival Servers rental, the control panel manages automatic backups.
 
 ## RCON commands
 
