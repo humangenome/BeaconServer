@@ -3,6 +3,12 @@
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 versioning is [SemVer](https://semver.org/).
 
+## [0.3.147] - 2026-12-13
+
+### Changed
+
+- Beacon servers run Subnautica 2's December hotfixes.
+
 ## [0.3.146] - 2026-12-01
 
 ### Changed
